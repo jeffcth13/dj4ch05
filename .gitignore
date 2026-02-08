@@ -1,0 +1,9 @@
+*.pyc
+__pycache__/
+media/
+staticfiles/
+.env
+.vscode/
+.DS_Store
+.idea/
+*.log
