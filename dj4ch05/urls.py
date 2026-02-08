@@ -20,5 +20,8 @@ from mysite import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', views.homepage)
+    path('', views.homepage),
+    path('about/<int:author_no>/', views.about),
+    path('list/<int:year>/<int:month>/<int:day>/', views.listing),
+    path('post/<int:year>/<int:month>/<int:day>/<int:post_num>/', views.post),
 ]
